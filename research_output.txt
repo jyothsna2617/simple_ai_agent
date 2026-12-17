@@ -1,0 +1,21 @@
+--- Research Output ---
+Timestamp: 2026-12-17 14:57:37
+
+This is my first AI Research Agent report.
+
+
+
+
+--- Research Output ---
+Timestamp: 2026-12-17 15:16:28
+
+{
+    "topic": "Artificial Intelligence",
+    "summary": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a broad field of research spanning computer science, engineering, and mathematics that develops software and methods allowing machines to perceive environments and take actions to maximize goal success. Prominent applications include search engines, chatbots, virtual assistants, autonomous vehicles, and generative content tools. Key techniques include machine learning, deep learning, artificial neural networks, and natural language processing.",
+    "sources": [
+        "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    ],
+    "tools_used": [
+        "wikipedia_tool"
+    ]
+}
